@@ -2,7 +2,7 @@ open Core
 open Advent
 
 let () =
-  let lines = In_channel.read_lines "./inputs/d01-15/input.txt" in
+  let lines = In_channel.read_lines "./inputs/d01/input.txt" in
   let chars = String.to_list (List.hd_exn lines) in
   let res =
     List.fold chars ~init:0 ~f:(fun acc c ->
